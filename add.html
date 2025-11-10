@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Practice - Programming Practice Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Add New Practice Session</h1>
+        
+        <form id="practice-form">
+            <div class="form-group">
+                <label for="problemName">Problem Name:</label>
+                <input type="text" id="problemName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="language">Programming Language:</label>
+                <select id="language" required>
+                    <option value="">Select Language</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="C++">C++</option>
+                    <option value="C">C</option>
+                    <option value="Go">Go</option>
+                    <option value="Rust">Rust</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="codeSnippet">Code Snippet:</label>
+                <textarea id="codeSnippet" placeholder="Paste your code here..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn">Save Practice</button>
+            <a href="index.html" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
